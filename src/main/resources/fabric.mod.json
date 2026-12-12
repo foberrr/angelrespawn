@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "angelrespawn",
+  "version": "${version}",
+  "name": "Angel Respawn",
+  "description": "Ölünce 'Öldün' ekranı yerine sinematik karartma ve gökyüzünden melek gibi iniş ile yeniden doğ.",
+  "authors": ["Sen"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.angelrespawn.AngelRespawn"],
+    "client": ["com.angelrespawn.AngelRespawnClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
